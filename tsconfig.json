@@ -1,0 +1,45 @@
+{
+  "compilerOptions": {
+    // Module & Resolution
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    // Target & Libs
+    "target": "ES2022",
+    "lib": [
+      "ES2022"
+    ],
+    // Paths
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "baseUrl": ".",
+    // Type Checking (Strict)
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "noUnusedLocals": true,
+    // "noUnusedParameters": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    // Source Maps (for debugging)
+    "sourceMap": true,
+    "declarationMap": true,
+    // Output
+    "declaration": true,
+    "removeComments": true,
+    "skipLibCheck": true,
+    // Decorators (enable if using NestJS / TypeORM)
+    // "experimentalDecorators": true,
+    // "emitDecoratorMetadata": true,
+  },
+  "include": [
+    "src/**/*"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "**/*.spec.ts",
+    "**/*.test.ts"
+  ]
+}
